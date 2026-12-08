@@ -1,0 +1,22 @@
+This package contains a modified copy of Gemma 4 E2B (google/gemma-4-E2B-it),
+made by Google DeepMind and licensed under the Apache License, Version 2.0.
+A copy of that license is in LICENSE-MODEL.txt.
+
+Changes made to the model:
+- All weights were compressed with TITHE, so their values are approximate.
+- The word list was cut from 262,144 to 117,088 word pieces, mainly English,
+  code and symbols.
+- The image and audio parts were removed.
+- Scales, norms and offsets were adjusted to match the original's predictions
+  more closely.
+
+Gemma is a trademark of Google LLC. This package is not made or endorsed by
+Google.
+
+The TITHE program itself is not open source. Its terms are in LICENSE-TITHE.txt.
+
+Also included, unchanged except for unused files left out:
+- Python 3.14, Python Software Foundation License: licenses\python.txt
+- NumPy 2.5, BSD 3-Clause License and others: licenses\numpy
+- tokenizers 0.23 by Hugging Face, Apache License, Version 2.0: the text is the same as
+  in LICENSE-MODEL.txt

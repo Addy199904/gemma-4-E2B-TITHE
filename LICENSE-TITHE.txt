@@ -1,0 +1,15 @@
+TITHE chat program
+Copyright (c) 2026 the author of TITHE. All rights reserved.
+
+This notice covers the TITHE program: the "tithe" folder and start-tithe.bat.
+
+You may download the program and run it as it comes in this package.
+Anything else, such as changing it, sharing it, selling it or using its code
+in other software, needs the author's written permission.
+
+The program is provided as is, without warranty of any kind. The author is not
+liable for any damage that comes from using it.
+
+The compressed model, gemma-4-E2B-it-en-code.tithe, is not covered by this
+notice. It is under the Apache License 2.0: see LICENSE-MODEL.txt. The other
+software in this package has its own licenses, listed in NOTICE.txt.
